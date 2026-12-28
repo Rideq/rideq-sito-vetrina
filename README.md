@@ -2,7 +2,7 @@
 
 Hub degli strumenti di Luca, Daniele e Matteo: app, simulatori e mappe che trasformano dati complessi in strumenti semplici da usare.
 
-Sito: https://rideq.github.io/BeFort/
+Sito: https://rideq.github.io/rideq-sito-vetrina/
 
 ## Struttura
 
